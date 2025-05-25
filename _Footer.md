@@ -1,0 +1,1 @@
+Assume any comprehensible text was written in the XSI manual, not by me.
